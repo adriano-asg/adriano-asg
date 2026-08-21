@@ -1,4 +1,4 @@
-# Olá, eu sou o Adriano 👋
+# Olá, eu sou Adriano 👋
 
 🇧🇷 **Português** | [🇺🇸 English below](#-hi-im-adriano-)
 
@@ -89,7 +89,7 @@ Atualmente estou aprofundando meus conhecimentos em **análise de dados (Power B
 
 # 🇺🇸 Hi, I'm Adriano 👋
 
-[🇧🇷 Português acima](#-olá-eu-sou-o-adriano-) | **English**
+[🇧🇷 Português acima](#-olá-eu-sou-adriano-) | **English**
 
 ---
 
